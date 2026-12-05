@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-04T01:57:39+00:00",
+  "updated_at": "2026-12-05T08:58:35+00:00",
   "items": [
     {
-      "title": "Postdoc in Analysis, probability and mathematical physics",
+      "title": "CeMM PhD Program in Molecular Technologies & Systems Medicine Call 2027",
       "institution": "",
       "country": "",
       "region": "Europe",
@@ -13,7 +13,22 @@
       "tags": [
         "geometry"
       ],
-      "url": "https://euraxess.ec.europa.eu/jobs/483461",
+      "url": "https://euraxess.ec.europa.eu/jobs/485490",
+      "priority": 2
+    },
+    {
+      "title": "Postdoc Impedance Eduction for Acoustic Liners and Perforated Flap Edge-Noise Reduction (AMPERE)",
+      "institution": "",
+      "country": "",
+      "region": "Europe",
+      "deadline": "",
+      "summary": "Imported from Euraxess search.",
+      "source": "Euraxess(search)",
+      "date_posted": "",
+      "tags": [
+        "geometry"
+      ],
+      "url": "https://euraxess.ec.europa.eu/jobs/485495",
       "priority": 2
     },
     {
@@ -24,7 +39,7 @@
       "deadline": "",
       "summary": "If you see this item, GitHub Actions updated jobs.json successfully.",
       "source": "local",
-      "date_posted": "2026-11-27",
+      "date_posted": "2026-12-05",
       "tags": [
         "symplectic",
         "contact",
