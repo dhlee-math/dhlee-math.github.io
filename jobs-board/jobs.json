@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T15:32:31+00:00",
+  "updated_at": "2026-12-13T14:22:33+00:00",
   "items": [
     {
-      "title": "CeMM PhD Program in Molecular Technologies & Systems Medicine Call 2027",
+      "title": "Postdoctoral scholarship (2 years) within Computer-Aided Cryptographic Design and Analysis.",
       "institution": "",
       "country": "",
       "region": "Europe",
@@ -13,22 +13,7 @@
       "tags": [
         "geometry"
       ],
-      "url": "https://euraxess.ec.europa.eu/jobs/485490",
-      "priority": 2
-    },
-    {
-      "title": "Postdoc Impedance Eduction for Acoustic Liners and Perforated Flap Edge-Noise Reduction (AMPERE)",
-      "institution": "",
-      "country": "",
-      "region": "Europe",
-      "deadline": "",
-      "summary": "Imported from Euraxess search.",
-      "source": "Euraxess(search)",
-      "date_posted": "",
-      "tags": [
-        "geometry"
-      ],
-      "url": "https://euraxess.ec.europa.eu/jobs/485495",
+      "url": "https://euraxess.ec.europa.eu/jobs/487206",
       "priority": 2
     },
     {
@@ -39,7 +24,7 @@
       "deadline": "",
       "summary": "If you see this item, GitHub Actions updated jobs.json successfully.",
       "source": "local",
-      "date_posted": "2026-12-05",
+      "date_posted": "2026-12-13",
       "tags": [
         "symplectic",
         "contact",
