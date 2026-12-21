@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T06:12:52+00:00",
+  "updated_at": "2026-12-21T07:11:33+00:00",
   "items": [
     {
-      "title": "Postdoctoral position in partial differential equations",
+      "title": "Postdoc in Artificial Intelligence and Machine Learning for Clinical Decision Support (re-advertisement)",
       "institution": "",
       "country": "",
       "region": "Europe",
@@ -11,10 +11,24 @@
       "source": "Euraxess(search)",
       "date_posted": "",
       "tags": [
-        "geometry",
-        "topology"
+        "geometry"
       ],
-      "url": "https://euraxess.ec.europa.eu/jobs/488851",
+      "url": "https://euraxess.ec.europa.eu/jobs/489025",
+      "priority": 2
+    },
+    {
+      "title": "Postdoctoral Researcher in Number Theory & Arithmetic Geometry",
+      "institution": "",
+      "country": "",
+      "region": "Europe",
+      "deadline": "",
+      "summary": "Imported from Euraxess search.",
+      "source": "Euraxess(search)",
+      "date_posted": "",
+      "tags": [
+        "geometry"
+      ],
+      "url": "https://euraxess.ec.europa.eu/jobs/489063",
       "priority": 2
     },
     {
@@ -25,7 +39,7 @@
       "deadline": "",
       "summary": "If you see this item, GitHub Actions updated jobs.json successfully.",
       "source": "local",
-      "date_posted": "2026-12-20",
+      "date_posted": "2026-12-21",
       "tags": [
         "symplectic",
         "contact",
